@@ -1,3 +1,5 @@
+[Source code](https://github.com/sfu-cl-lab/FactorBase/blob/master/src/MakeSetup.java)
+
 # Dependencies
 
 Set variables from config file.
