@@ -4,9 +4,7 @@ Assumes that a Bayes net structure has been learned and is stored in @database@_
 
 # Dependencies
 
-1. Calls [Markov Blanket Setup](https://github.com/sfu-cl-lab/FactorBase/wiki/MarkovBlanket) to set up Markov blanket in @database@_BN. There should be tables that list for each node
+1. Calls [Markov Blanket Setup](https://github.com/sfu-cl-lab/FactorBase/wiki/MarkovBlanket) to set up Markov blanket in @database@_BN. 
 
-   + its  parents
-   + its childre
-   + its spouses (parents of children)
+2. Calls [Make Setup](https://github.com/sfu-cl-lab/FactorBase/wiki/MakeSetup)  to create setup database (i.e., the metadata database). If the metadata database already exists, this can be skipped by specifying the right option in the config file.
 
