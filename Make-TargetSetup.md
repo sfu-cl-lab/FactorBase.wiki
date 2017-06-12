@@ -12,5 +12,7 @@ Assumes that a Bayes net structure has been learned and is stored in @database@_
 
 3. Transfer metadata from BN database to new target setup database called target_setup using [this script](https://github.com/sfu-cl-lab/FactorBase/blob/master/src/scripts/transfer_to_target.sql).
 
+4. Copy tables and data from databaseName_test to databaseName1. [What would be examples of those?]
+
 
 
