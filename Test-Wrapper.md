@@ -1,5 +1,5 @@
 # Calls
-+ Creates Target Database by invoking the method `runMakeTargetSetup()` in [MakeTargetSetup](https://github.com/sfu-cl-lab/FactorBase/wiki/Make-TargetSetup)
++ Creates Target Database by invoking the method `runMakeTargetSetup()` in [MakeTargetSetup](https://github.com/sfu-cl-lab/FactorBase/wiki/MakeTargetSetup)
 + Read configuration file for TestWrapper
 + Preprocessing 
   * Drop the `mult` column in `@database@_BN.*_cp` tables
