@@ -13,7 +13,7 @@
      * [ProcessTargetParent()]()
      * [ProcessTargetChildren()]()
   * Extends the final_CT tables for each functorId with all possible values by invoking [Extend_Final_CT()]() <!-- Run time reported -->
-  * Removes the not applicable ones by Computing the Frequency [Update_CT(CurrendID_List,current_id1 )]()<!-- Run time reported --> 
+  * Removes the not applicable ones by Computing the Frequency [Update_CT()]()<!-- Run time reported --> 
   * Calls [createSubFinal2_zqian()]()
   * Calls [createFinal3_zqian()]()
   * ~! [ToDo for Performance Analysis]()
