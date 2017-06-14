@@ -2,8 +2,8 @@
 + Creates Target Database by invoking the method `runMakeTargetSetup()` in [MakeTargetSetup](https://github.com/sfu-cl-lab/FactorBase/wiki/Make-TargetSetup)
 + Read configuration file for TestWrapper
 + Preprocessing 
-  * Drop the `mult` column in @database@_BN.*_cp tables
-  * Remap the rnid with orig_rnid
+  * Drop the `mult` column in `@database@_BN.*_cp` tables
+  * Remap the `rnid` with `orig_rnid`
 + Stores each functor in an ArrayList of strings (as returned by method [GetFunctors](https://github.com/sfu-cl-lab/FactorBase/wiki/GetFunctors) )
 + Creates new schema and connects to following databases :
   * @database@_target_final_CT
@@ -16,7 +16,7 @@
   * Removes the not applicable ones by Computing the Frequency [Update_CT(CurrendID_List,current_id1 )]()<!-- Run time reported --> 
   * Calls [createSubFinal2_zqian]()
   * Calls [createFinal3_zqian]()
-  * [ToDo for Performance Analysis]()
+  * ~! [ToDo for Performance Analysis]()
   * Cleanup for next functor by dropping tables 
     * 1Nodes  
     * 2Nodes  
