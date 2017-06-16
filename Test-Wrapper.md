@@ -1,3 +1,7 @@
+# Comments 
++ Errors at CREATE TABLE unielwin_target_final_CT.`diff(course0)_CT` like unielwin_target_db.`local_CT`;
+as Table 'unielwin_target_db.local_CT' doesn't exist.
++ ToDo : local_CT tables
 # Calls
 + Creates Target Database by invoking the method `runMakeTargetSetup()` in [MakeTargetSetup](https://github.com/sfu-cl-lab/FactorBase/wiki/MakeTargetSetup)
 + Read configuration file for TestWrapper
