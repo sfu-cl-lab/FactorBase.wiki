@@ -26,7 +26,7 @@ Assumes the following steps have been taken:
 
 1. Runs script `transfer.sql`. Transfer metadata from `setup_db` to `bn_db`.
 2. Generates relationship chain lattice in `bn_db`. 
-3. Generates more metadata using `metadata_3.sql` or a variant depending on which option was chosen (link analysis on or off). 
+3. Generates more metadata using `metadata_2.sql` or a variant depending on which option was chosen (link analysis on or off). 
 
 Then does the following:
 
