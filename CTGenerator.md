@@ -22,6 +22,19 @@ The procedure is passed connections objects for different databases.
 ***
 # Program Flow
 
+Assumes the following steps have been taken:
+
+1. Runs script `transfer.sql`. Transfer metadata from `setup_db` to `bn_db`.
+2. Generates relationship chain lattice in `bn_db`. 
+3. Generates more metadata using metadata_3.sql or a variant depending on which option was chosen (link analysis on or off). 
+
+Then does the following:
+
+1. Builds contingency tables for each population variable (`BuildCT_Pvars`). 
+2. For each relationship chain length, builds contingency tables for that length (`BuildCT_Rnodes_join`). 
+
+If link analysis is off, the procedure uses simple table joins. If it is on, it performs a virtual join using the Moebius Transform.
+
 # TODO
 
 + Make this a self-contained repository.
