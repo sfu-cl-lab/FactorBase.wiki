@@ -1,13 +1,14 @@
+[Source Code](https://github.com/sfu-cl-lab/FactorBase/blob/master/src/lattice/LatticeGenerator.java)
 
-Method generate()
+# Method generate()
 
-# Input 
+## Input 
 Connection: con to `_BN` database
 
-# Output 
+## Output 
 Integer: max number of members
 
-# Called at
+## Called at
 In BayesBaseCT_SortMerge.buildCT()
 after transfer.sql
 before metadata_2.sql (deprecated) 
