@@ -37,4 +37,43 @@ In BayesBaseCT_SortMerge.buildCT()
 * Adds each name in table `lattice_set` to a local ArrayList `sets`
 ## Calls
 createNewSets() 
-@param ArrayList: sets 
+
+# Method createNewSets() 
+
+## Input 
+ArrayList: `sets`
+Uses static variable `firstSets`
+
+## Calls
+* [nodeSplit()]()  split a lattice node into a list of relation nodes
+* [checkConstraints()]() 
+* [nodeJoin()]() generate a new lattice node by join a list of relation nodes
+* Executes SQL Inserts into tables `lattice_set `, `lattice_rel ` and `lattice_membership`
+
+# Method checkConstraints()
+
+* Executes SQL Select on table `RNodes`
+* Adds the pvid1, pvid2 to HashSet `firstSetKeys ` where rnid is firstSet.
+* Adds the pvid1, pvid2 to HashSet `secondSetKeys ` where rnid is secondSet.
+
+## Input 
+String Array: firstSet
+String Array: secondSetParts
+
+## Output 
+boolean
+
+# Method nodeJoin()
+## Input 
+HashSet: newSet
+
+* Join each item in newSet in sorted order by String concatenation separated by comma
+# Method nodeSplit()
+
+## Input 
+String: node
+
+## Output 
+String Array: nodes
+
+* Split nodes on the delimiter and starting ending apostrophe.
