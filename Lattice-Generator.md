@@ -19,7 +19,7 @@ Integer: max number of members
 * before metadata_2.sql (deprecated) 
 ** i.e. functorNode.sql, contingencyTables.sql, bayesNetLearnin.sql
 
-NOTE: Current version calls short_rnid_LatticeGenerator.generate() at this place
+NOTE: Current version calls [short_rnid_LatticeGenerator.generate()](https://github.com/sfu-cl-lab/FactorBase/wiki/short_rnid_LatticeGenerator#method-generate) at this place
 # Method readFirstSets()
 
 * Executes SQL `select rnid from RNodes;`
