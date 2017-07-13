@@ -37,7 +37,7 @@ NOTE: Current version calls [short_rnid_LatticeGenerator.generate()](https://git
 * Executes SQL `select name from lattice_set where length = " + setLength + ";` on `_BN` database
 * Adds each name in table `lattice_set` to a local ArrayList `sets`
 ## Calls
-createNewSets() 
+* [createNewSets()](https://github.com/sfu-cl-lab/FactorBase/wiki/Lattice-Generator#method-createnewsets)
 
 # Method createNewSets() 
 
