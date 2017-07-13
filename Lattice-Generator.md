@@ -14,11 +14,12 @@ Integer: max number of members
 3. [generateTree()](https://github.com/sfu-cl-lab/FactorBase/wiki/Lattice-Generator#method-generatetree) generate lattice tree
  
 ## Called at
-In BayesBaseCT_SortMerge.buildCT()
+(Should be called at) BayesBaseCT_SortMerge.buildCT()
 * after transfer.sql
 * before metadata_2.sql (deprecated) 
 ** i.e. functorNode.sql, contingencyTables.sql, bayesNetLearnin.sql
 
+NOTE: Current version calls short_rnid_LatticeGenerator.generate() at this place
 # Method readFirstSets()
 
 * Executes SQL `select rnid from RNodes;`
