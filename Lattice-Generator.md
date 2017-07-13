@@ -9,9 +9,9 @@ Connection: con to `_BN` database
 Integer: max number of members
 
 ## Calls 
-1. [readFirstSets()]() read first sest from RFunctors
-2. [init()]() init createdSet + truncate tables + add first sets to db
-3. [generateTree()]() generate lattice tree
+1. [readFirstSets()](https://github.com/sfu-cl-lab/FactorBase/wiki/Lattice-Generator#method-readfirstsets) read first sest from RFunctors
+2. [init()](https://github.com/sfu-cl-lab/FactorBase/wiki/Lattice-Generator#method-init) init createdSet + truncate tables + add first sets to db
+3. [generateTree(https://github.com/sfu-cl-lab/FactorBase/wiki/Lattice-Generator#method-generateTree)]() generate lattice tree
  
 ## Called at
 In BayesBaseCT_SortMerge.buildCT()
