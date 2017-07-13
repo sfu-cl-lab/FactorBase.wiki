@@ -45,9 +45,9 @@ ArrayList: `sets`
 Uses static variable `firstSets`
 
 ## Calls
-* [nodeSplit()]()  split a lattice node into a list of relation nodes
-* [checkConstraints()]() 
-* [nodeJoin()]() generate a new lattice node by join a list of relation nodes
+* [nodeSplit()](https://github.com/sfu-cl-lab/FactorBase/wiki/Lattice-Generator#method-nodesplit)  split a lattice node into a list of relation nodes
+* [checkConstraints()](https://github.com/sfu-cl-lab/FactorBase/wiki/Lattice-Generator#method-checkconstraints) 
+* [nodeJoin()](https://github.com/sfu-cl-lab/FactorBase/wiki/Lattice-Generator#method-nodejoin) generate a new lattice node by join a list of relation nodes
 * Executes SQL Inserts into tables `lattice_set `, `lattice_rel ` and `lattice_membership`
 
 # Method checkConstraints()
