@@ -17,7 +17,7 @@ Integer: max number of members
 (Should be called at) BayesBaseCT_SortMerge.buildCT()
 * after transfer.sql
 * before metadata_2.sql (deprecated) 
-* * i.e. functorNode.sql, contingencyTables.sql, bayesNetLearning.sql
+  * i.e. functorNode.sql, contingencyTables.sql, bayesNetLearning.sql
 
 NOTE: Current version calls [short_rnid_LatticeGenerator.generate()](https://github.com/sfu-cl-lab/FactorBase/wiki/short_rnid_LatticeGenerator#method-generate) at this place
 # Method readFirstSets()
