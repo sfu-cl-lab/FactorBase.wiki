@@ -2,6 +2,8 @@ Welcome to the FactorBase wiki! This is an overview of key procedures, their dep
 
 # System Flow
 
+RunBB.java is the main file calling subroutines. Here's roughly what it does.
+
 1. Run MakeSetup to create `db_setup`. The setup database contains two tables that can be modified (by a user or program).
 
    1. `FunctorSet`. By default, this is the complete set of functor node. Functors can be deleted to be excluded from analysis.
